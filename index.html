@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabuada</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Tabuada</h1>
+        <p>Digite o número que deseja ver a tabuada:</p>
+
+        <form id="formTabuada">
+            <input type="number" id="numero" placeholder="Número" step="any" required>
+            <button idtype="submit">Gerar</button>
+        </form>
+
+        <p id="mensagem"></p>
+
+        <div id="resultado">
+            <h2 id="tituloResultado"></h2>
+            <ul id="listaTabuada"></ul>
+            <button type="button" id="botaoLimpar">Limpar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
